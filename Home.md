@@ -1,0 +1,1 @@
+MAsalalalrni tartib bilan ishlash qoidalari
